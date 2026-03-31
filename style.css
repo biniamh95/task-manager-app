@@ -1,0 +1,116 @@
+body{
+font-family: Arial;
+background:#0f172a;
+color:white;
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+}
+
+.container{
+background:#1e293b;
+padding:30px;
+border-radius:10px;
+width:400px;
+box-shadow:0 10px 30px rgba(0,0,0,0.4);
+}
+
+.input-section{
+display:flex;
+gap:10px;
+}
+
+input{
+flex:1;
+padding:10px;
+border:none;
+border-radius:5px;
+}
+
+button{
+background:#3b82f6;
+color:white;
+border:none;
+padding:10px;
+cursor:pointer;
+border-radius:5px;
+}
+
+button:hover{
+background:#2563eb;
+}
+
+ul{
+list-style:none;
+padding:0;
+margin-top:20px;
+}
+
+li{
+background:#334155;
+padding:10px;
+margin-bottom:10px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+border-radius:5px;
+}
+
+li.completed{
+text-decoration:line-through;
+opacity:0.6;
+}
+
+.delete-btn{
+background:red;
+border:none;
+color:white;
+padding:5px 10px;
+cursor:pointer;
+border-radius:5px;
+}
+.about-app{
+background:#334155;
+padding:15px;
+border-radius:8px;
+margin-bottom:20px;
+font-size:14px;
+line-height:1.5;
+}
+.input-section{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:10px;
+margin-bottom:20px;
+}
+
+.input-section input,
+.input-section select,
+.input-section button{
+padding:10px;
+border:none;
+border-radius:6px;
+}
+small{
+color:#cbd5f5;
+font-size:12px;
+}
+.filters{
+display:flex;
+gap:10px;
+margin-bottom:15px;
+}
+
+.filters button{
+padding:8px 12px;
+border:none;
+border-radius:5px;
+background:#475569;
+color:white;
+cursor:pointer;
+}
+
+.filters button:hover{
+background:#64748b;
+}
